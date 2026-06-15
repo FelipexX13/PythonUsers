@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Entornos virtuales ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Editores / IDEs ---
+.vscode/
+.idea/
+*.swp
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Datos generados por la aplicación (salida en tiempo de ejecución) ---
+usuarios.txt
+usuarios_validos.txt
+errores.txt
+
+# Nota: entrada_con_errores.txt SÍ se versiona (es el archivo de prueba del reto 4).

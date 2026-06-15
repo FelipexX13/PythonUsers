@@ -1,0 +1,6 @@
+Carlos,25
+Ana,treinta
+Pedro,22
+,40
+Lucía,-5
+Mario,28
